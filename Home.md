@@ -7,9 +7,19 @@ Welcome to the Psychological-Projective-Drawings-analysis-app wiki!
 - Psychology / Emotion Analysis and Recording Application using "Art Psychological Test" and "Drawing Diary"
 
 ## Team member information
-
 - 201635807 김준호 inpie212@gmail.com
 - 201635832 이상운 
 - 201835488 이새영 piggyrabbit@naver.com 
 - 201835525 정현서 windymay1920@gmail.com
 
+## Motivation
+According to the media, the number of patients with depression has soared in the last six years.
+In particular, the number of patients in their 20s nearly doubled.(86.5%)
+The cause is employment, study, etc.
+
+Social awareness of depression is negative.
+I don't think of depression as a disease, but I think psychological counseling is only given to people with mental problems.
+For this reason, only 5 percent of patients are treated for depression.
+Also, many people do not realize depression because of blind spot error and the pitfalls of self-biasedness, and often do not realize depression.
+
+That's why we planned the development.
