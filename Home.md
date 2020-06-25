@@ -26,10 +26,14 @@ That's why we planned the development.
 
 ## Characteristic & Function
 1. Psychology / Emotion Analysis
-- Psychology analysis using art psychological test
-- Emotion Analysis using writing(Diary)
-
+1.1. Psychology analysis using art psychological test
+1.2. Emotion Analysis using writing(Diary)
 
 2. Psychology / Emotion State Record
 - Record psychological/emotional status by date
 - Psychological/emotional changes can be checked
+
+3. Counsel Necessity Notice
+- Notify the user deemed necessary for psychological counseling
+
+
