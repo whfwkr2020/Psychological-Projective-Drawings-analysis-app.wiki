@@ -49,5 +49,5 @@ That's why we planned the development.
 3. Diary Writing has Scientific Effect such as weakening the state of depression, enhancing social relationships, improving memory and organizing thoughts
 
 ## Entire System Structure
-![](<img width="913" alt="그림1" src="https://user-images.githubusercontent.com/57608392/85722103-f0865180-b72c-11ea-841e-ea10e796385b.png">)
+<img width="913" alt="그림1" src="https://user-images.githubusercontent.com/57608392/85722103-f0865180-b72c-11ea-841e-ea10e796385b.png">
 
