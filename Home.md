@@ -1,10 +1,10 @@
 Welcome to the Psychological-Projective-Drawings-analysis-app wiki!
 
-#Proposal
+# Proposal
 
-##Title
+## Title
 
 Psychology / Emotion Analysis and Recording Application using "Art Psychological Test" and "Drawing Diary"
 
-##Team member information
-201635807 김준호 inpie212@gmail.com
+## Team member information
+- 201635807 김준호 inpie212@gmail.com
