@@ -29,6 +29,7 @@ That's why we planned the development.
 - Psychology analysis using art psychological test
 - Emotion Analysis using writing(Diary)
 
+
 2. Psychology / Emotion State Record
- - Record psychological/emotional status by date
-  - Psychological/emotional changes can be checked
+- Record psychological/emotional status by date
+- Psychological/emotional changes can be checked
