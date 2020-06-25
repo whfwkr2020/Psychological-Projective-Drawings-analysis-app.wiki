@@ -27,13 +27,13 @@ That's why we planned the development.
 ## Characteristic & Function
 1. Psychology / Emotion Analysis
 
-1.1. Psychology analysis using art psychological test
-- Test type: HTP, PITR
-- User draws a drawing about the test that user chose
-- Extract object from the test such as person, tree
-- Show psychoanalysis results based on test type
+   1.1. Psychology analysis using art psychological test
+   - Test type: HTP, PITR
+   - User draws a drawing about the test that user chose
+   - Extract object from the test such as person, tree
+   - Show psychoanalysis results based on test type
 
-1.2. Emotion Analysis using writing(Diary)
+   1.2. Emotion Analysis using writing(Diary)
    - User writes a drawing diary
    - Emotional analysis by extracting positive and negative words from the text
 
