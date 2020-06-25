@@ -26,7 +26,7 @@ That's why we planned the development.
 
 ## Characteristic & Function
 1. Psychology / Emotion Analysis
-1.1. Psychology analysis using art psychological test
+   1.1. Psychology analysis using art psychological test
 1.2. Emotion Analysis using writing(Diary)
 
 2. Psychology / Emotion State Record
