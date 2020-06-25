@@ -34,7 +34,7 @@ That's why we planned the development.
    - Show psychoanalysis results based on test type
 
    1.2. Emotion Analysis using writing(Diary)
-   - User writes a drawing diary
+- User writes a drawing diary
    - Emotional analysis by extracting positive and negative words from the text
 
 2. Psychology / Emotion State Record
