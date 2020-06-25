@@ -3,6 +3,6 @@ Welcome to the Psychological-Projective-Drawings-analysis-app wiki!
 # Proposal
 
 ## -Title
-Psychology / emotion analysis and recording application using art psychological test and diary
+Psychology / Emotion Analysis and Recording Application using "Art Psychological Test" and "Drawing Diary"
 
 ## - Team member information
