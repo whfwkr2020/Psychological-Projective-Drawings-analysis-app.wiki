@@ -38,7 +38,7 @@ We voted among several ideas, and we chose **Analysis of driving pattern using e
 ***
 
 ## week 5 (04/27 ~ 05/03)
-_**Idea Development**_
+### _Idea Development_
 We investigated the reason for the necessory of program, the existing program, the technology used, and the equipment required for implementation (eye tracker, racing wheel, driving simulator). During our investigation, we found that a wearable eye tracker was quite expensive.
 
 ### _Idea Brainstorming_
@@ -47,7 +47,7 @@ We investigated the reason for the necessory of program, the existing program, t
 ***
 
 ## week 6 (05/04 ~ 05/10)
-_**Idea Development**_
+### _Idea Development_
 I have written a plan for'Driving Pattern Analysis Program Using Eye Tracker'. The contents of the plan are: 1. Necessity and purpose of the program 2. Goals and originality 3. Prior research 4. Implementation contents and methods 5. Expected effects and utilization 6. Schedule.
 
 The difficulty of implementing the program is high and the price of equipment (eye tracker, racing wheel) is high, so we decided to think of other ideas.
@@ -62,7 +62,7 @@ The difficulty of implementing the program is high and the price of equipment (e
 4. **A program that identifies consumers' movements, products of interest, and inclination through sensors installed in stores**: This program analyzes users' movements, products of interest, and provides feedback on product placement.
 5. **Psychology/Emotion Analysis and Recording Application using “Art Psychological Test” &   “Drawing diary”**
 
-_**Idea Development**_
+### _Idea Development_
 We developed the idea for 1. Psychology/Emotion Analysis and Recording Application using “Art Psychological Test” & “Drawing diary”, 2. Liquid volume measurement with photos, 3. Security system using face & motion recognition
 
 ***
@@ -71,32 +71,32 @@ We developed the idea for 1. Psychology/Emotion Analysis and Recording Applicati
 
 We finally selected **Psychology/Emotion Analysis and Recording Application using “Art Psychological Test” & “Drawing diary”** as the main subject.
 
-_**Idea Development**_
+### _Idea Development_
 We made a presentation consisting of 1. Development motivation, 2. Features and functions, 3. Objectives and expected effects, 4. Prior research, 5. Existing and related programs, 6. Implementation methods and technologies used.
 We focused on art psychological diagnosis techniques, datasets to be used, object recognition techniques, and emotion analysis techniques in text.
 
 ***
 
 ## week 9 (05/25 ~ 05/31)
-_**Idea Development**_
+### _Idea Development_
 We summarized the feasible parts of art psychological diagnostic methods such as fish family painting, liberalization, HTP, and PITR. As a result, it was decided to implement HTP and PITR tests.
 
 ***
 
 ## week 10 (06/01 ~ 06/07)
-_**Idea Development**_
+### _Idea Development_
 We added the measurement method in detail in the HTP and PITR tests. And we classified scenarios according to measurement method such as the presence or absence of an object, the size of an object, and the location of an object.
 
 ***
 
 ## week 11 (06/08 ~ 06/14)
-_**Idea Development**_
+### _Idea Development_
 We added user usage examples and system architecture.
 
 ***
 
 ## week 12 (06/15 ~ 06/21)
-_**Idea Development**_
+### _Idea Development_
 In addition to the existing dataset('quick, draw!), a new dataset (TU-berlin) has been added.
 We shared roles and made plans for implementation during the fall semester.
 
