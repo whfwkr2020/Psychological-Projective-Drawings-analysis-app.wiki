@@ -23,7 +23,7 @@ For this reason, only 5 percent of patients are treated for depression.
 Also, many people do not realize depression because of blind spot error and the pitfalls of self-biasedness, and often do not realize depression.
 
 That's why we planned the development.
-## Characteristic & Function
+## Functions  & Key Features
 1. Psychology / Emotion Analysis
 
    1.1. Psychology analysis using art psychological test
