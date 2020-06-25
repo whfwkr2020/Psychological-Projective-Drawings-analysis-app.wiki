@@ -103,5 +103,6 @@ We shared roles and made plans for implementation during the fall semester.
 ***
 
 ## week 13 (06/22 ~ 06/28)
-Preparation for final presentation
-We revised the presentation material for the final presentation. You can see a video on the proposal presentation in __.
+### _Preparation for final presentation_
+We revised the presentation material for the final presentation.
+You can see a video on the proposal presentation in __.
