@@ -23,7 +23,6 @@ For this reason, only 5 percent of patients are treated for depression.
 Also, many people do not realize depression because of blind spot error and the pitfalls of self-biasedness, and often do not realize depression.
 
 That's why we planned the development.
-
 ## Characteristic & Function
 1. Psychology / Emotion Analysis
 
@@ -34,7 +33,7 @@ That's why we planned the development.
    - Show psychoanalysis results based on test type
 
    1.2. Emotion Analysis using writing(Diary)
-- User writes a drawing diary
+   - User writes a drawing diary
    - Emotional analysis by extracting positive and negative words from the text
 
 2. Psychology / Emotion State Record
@@ -44,4 +43,11 @@ That's why we planned the development.
 3. Counsel Necessity Notice
 - Notify the user deemed necessary for psychological counseling
 
+## Purpose & Expected Effect
+1. Possible to understand oneself objectively
+2. Psychological counseling can be induced to users with unstable psychological conditions to prevent extreme choices such as suicide.
+3. Diary Writing has Scientific Effect such as weakening the state of depression, enhancing social relationships, improving memory and organizing thoughts
+
+## Entire System Structure
+![](<img width="913" alt="그림1" src="https://user-images.githubusercontent.com/57608392/85722103-f0865180-b72c-11ea-841e-ea10e796385b.png">)
 
