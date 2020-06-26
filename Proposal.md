@@ -1,5 +1,3 @@
-# Proposal
-
 ## Title
 
 - Psychology / Emotion Analysis and Recording Application using "Art Psychological Test" and "Drawing Diary"
