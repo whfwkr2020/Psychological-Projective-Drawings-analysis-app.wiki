@@ -48,7 +48,7 @@ We investigated the reason for the necessory of program, the existing program, t
 
 ## week 6 (05/04 ~ 05/10)
 ### _Idea Development_
-I have written a plan for'Driving Pattern Analysis Program Using Eye Tracker'. The contents of the plan are: 1. Necessity and purpose of the program 2. Goals and originality 3. Prior research 4. Implementation contents and methods 5. Expected effects and utilization 6. Schedule.
+We have written a plan for'Driving Pattern Analysis Program Using Eye Tracker'. The contents of the plan are: 1. Necessity and purpose of the program 2. Goals and originality 3. Prior research 4. Implementation contents and methods 5. Expected effects and utilization 6. Schedule.
 
 The difficulty of implementing the program is high and the price of equipment (eye tracker, racing wheel) is high, so we decided to think of other ideas.
 
