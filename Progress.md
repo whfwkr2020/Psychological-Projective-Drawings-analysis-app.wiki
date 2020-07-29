@@ -106,3 +106,12 @@ We shared roles and made plans for implementation during the fall semester.
 ### _Preparation for final presentation_
 We revised the presentation material for the final presentation.
 You can see a video on the proposal presentation in __.
+
+***
+
+# Summer 2020
+
+## week 1 (07/20 ~ 07/26)
+### _App Development_
+Configure the design of the ui/ux for Android applications via Adobe XD.
+Establish a deep learning plan for understanding picture analysis technology.
