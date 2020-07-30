@@ -118,7 +118,7 @@ Establish a deep learning plan for understanding picture analysis technology.
 
 ***
 
-## week 1 (07/20 ~ 07/26)
+## week 2 (07/27 ~ 07/31)
 ### _App Development_
 Configure the design of the database for Android applications via firebase.
 Find to model for image and text recognize.
