@@ -115,3 +115,10 @@ You can see a video on the proposal presentation in __.
 ### _App Development_
 Configure the design of the ui/ux for Android applications via Adobe XD.
 Establish a deep learning plan for understanding picture analysis technology.
+
+***
+
+## week 1 (07/20 ~ 07/26)
+### _App Development_
+Configure the design of the database for Android applications via firebase.
+Find to model for image and text recognize.
