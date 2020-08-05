@@ -122,3 +122,9 @@ Establish a deep learning plan for understanding picture analysis technology.
 ### _App Development_
 Configure the design of the database for Android applications via firebase.
 Find to model for image and text recognize.
+
+***
+
+## week 3 (08/01 ~ 08/05)
+### _App Development_
+Add the analysis result text of the HTP and PITR, and the keywords to use for the analysis, on the scenarios of HTP and PITR test which is organized before.
