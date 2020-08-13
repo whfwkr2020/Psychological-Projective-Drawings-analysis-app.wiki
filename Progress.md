@@ -128,3 +128,9 @@ Find to model for image and text recognize.
 ## week 3 (08/01 ~ 08/05)
 ### _App Development_
 Add the analysis result text of the HTP and PITR, and the keywords to use for the analysis, on the scenarios of HTP and PITR test which is organized before.
+
+***
+
+## week 4 (08/06 ~ 08/12)
+Psychological tests were further investigated.
+Deep learning model investigation
