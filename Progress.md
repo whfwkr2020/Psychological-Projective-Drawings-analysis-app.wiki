@@ -134,3 +134,10 @@ Add the analysis result text of the HTP and PITR, and the keywords to use for th
 ## week 4 (08/06 ~ 08/12)
 Psychological tests were further investigated.
 Deep learning model investigation
+
+***
+
+## week 5 (08/013 ~ 08/19)
+Psychological tests were further investigated.
+Deep learning model investigation.
+Create designs for mobile applications using Android studios.
