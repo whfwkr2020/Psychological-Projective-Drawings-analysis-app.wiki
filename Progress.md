@@ -141,3 +141,15 @@ Deep learning model investigation
 Psychological tests were further investigated.
 Deep learning model investigation.
 Create designs for mobile applications using Android studios.
+
+# Fall 2020
+
+## week 1 (09/07 ~ 09/13)
+### _Image Labeling_
+We labeled 2000 images using an image labeling tool.
+
+***
+
+## week 2 (09/14 ~ 09/20)
+### _App Development_
+We implemented a login function, a nearby hospital search function, and a sketch function.
