@@ -142,6 +142,8 @@ Psychological tests were further investigated.
 Deep learning model investigation.
 Create designs for mobile applications using Android studios.
 
+***
+
 # Fall 2020
 
 ## week 1 (09/07 ~ 09/13)
