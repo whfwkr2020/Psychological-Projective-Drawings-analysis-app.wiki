@@ -148,7 +148,7 @@ Create designs for mobile applications using Android studios.
 
 ## week 1 (09/07 ~ 09/13)
 ### _Image Labeling_
-We labeled 2000 images using an image labeling tool.
+We labeled 2000 images using an image labeling tool(github.com/tzutalin/labelImg).
 
 ***
 
