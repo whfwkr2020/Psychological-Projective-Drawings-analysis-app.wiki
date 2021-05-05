@@ -12,7 +12,7 @@ Welcome to the Psychological-Projective-Drawings-analysis-app wiki!
 
 ## Table of Contents
 - [Home](#home)
-- [1. Proposal](#1.-proposal)
+- [1. Proposal](#1.-Proposal)
 - [2.1. Progress(2020 1st semester)](#2.1.-progress(2020-1st-semester))
 - [2.2. Progress(2020 2nd semester)](#2.2.-progress(2020-2nd-semester))
 - [3. Model](#3.-model)
