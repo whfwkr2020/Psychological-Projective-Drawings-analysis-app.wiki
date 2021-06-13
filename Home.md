@@ -17,4 +17,5 @@ Welcome to the Psychological-Projective-Drawings-analysis-app wiki!
 - [2.2. Progress(2020 2nd semester)](https://github.com/whfwkr2020/Psychological-Projective-Drawings-analysis-app/wiki/2.2.-Progress(2020-2nd-semester))
 - [3. Model](https://github.com/whfwkr2020/Psychological-Projective-Drawings-analysis-app/wiki/3.-Model)
 - [4. Android & DB](https://github.com/whfwkr2020/Psychological-Projective-Drawings-analysis-app/wiki/4.-Android-&-DB)
-- [5. Presentation Video](https://github.com/whfwkr2020/Psychological-Projective-Drawings-analysis-app/wiki/5.-Presentation-Video)
+- [5. Documentation] (https://github.com/whfwkr2020/Psychological-Projective-Drawings-analysis-app/wiki/5.-Documentation)
+- [6. Presentation Video](https://github.com/whfwkr2020/Psychological-Projective-Drawings-analysis-app/wiki/6.-Presentation-Video)
